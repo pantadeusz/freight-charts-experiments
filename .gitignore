@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+__pycache__/
+*.py[cod]
+
+brent_daily.csv
+freight_daily.csv
+m3_daily.csv
+freight_vs_oil.png
