@@ -1,0 +1,5 @@
+pymongo
+yfinance
+matplotlib
+pandas
+requests
